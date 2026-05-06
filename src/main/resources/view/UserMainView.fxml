@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="500.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.donation.controller.UserMainController">
+
+    <left>
+        <VBox alignment="TOP_CENTER" prefWidth="220.0" spacing="15.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="40.0" />
+            </padding>
+
+            <Label text="👤" textFill="#e0e0e0">
+                <font>
+                    <Font size="50.0" />
+                </font>
+            </Label>
+
+            <Label fx:id="userNameLabel" text="Ad Soyad" textAlignment="CENTER" wrapText="true">
+                <font>
+                    <Font name="System Bold" size="18.0" />
+                </font>
+            </Label>
+
+            <Separator prefWidth="200.0" />
+
+            <VBox spacing="10.0" VBox.vgrow="ALWAYS">
+                <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Ayarlar" />
+                <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleLogout" styleClass="danger-button" text="Çıkış Yap" />
+            </VBox>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="20.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+            </padding>
+
+            <Label text="Bağış Yap">
+                <font>
+                    <Font name="System Bold" size="28.0" />
+                </font>
+            </Label>
+
+            <VBox spacing="8.0">
+                <Label text="Bağış Yapılacak Kurum:" />
+                <ComboBox fx:id="institutionComboBox" maxWidth="1.7976931348623157E308" onAction="#handleInstitutionSelection" prefHeight="35.0" />
+            </VBox>
+
+            <VBox spacing="5.0" styleClass="info-box">
+                <padding>
+                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                </padding>
+                <Label styleClass="info-box-title" text="Kurum Hakkında:" underline="false">
+                    <font>
+                        <Font size="13.0" />
+                    </font>
+                </Label>
+                <Label fx:id="descriptionLabel" styleClass="info-box-content" text="Kurum açıklaması burada yer alacak..." wrapText="true"/>
+            </VBox>
+
+            <HBox spacing="20.0">
+                <VBox spacing="8.0" HBox.hgrow="ALWAYS">
+                    <Label text="Ödeme Yöntemi:" />
+                    <ComboBox fx:id="paymentMethodComboBox" maxWidth="1.7976931348623157E308" prefHeight="35.0" />
+                </VBox>
+
+                <VBox spacing="8.0" HBox.hgrow="ALWAYS">
+                    <Label text="Bağış Tutarı (TL):" />
+                    <TextField fx:id="amountField" prefHeight="35.0" promptText="0.00" />
+                </VBox>
+            </HBox>
+
+            <Button defaultButton="true" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleDonate" prefHeight="45.0" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px;" text="BAĞIŞI TAMAMLA" />
+        </VBox>
+    </center>
+</BorderPane>

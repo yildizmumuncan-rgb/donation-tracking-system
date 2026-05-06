@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="10.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.donation.controller.StaffUsersController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label text="Kullanıcı Ara:">
+            <font>
+                <Font name="System Bold" size="12.0" />
+            </font>
+        </Label>
+        <TextField fx:id="searchField" promptText="Ad, Telefon veya E-posta..." HBox.hgrow="ALWAYS" />
+    </HBox>
+
+    <TableView fx:id="userTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colName" prefWidth="120.0" text="Ad" />
+            <TableColumn fx:id="colSurname" prefWidth="120.0" text="Soyad" />
+            <TableColumn fx:id="colEmail" prefWidth="200.0" text="E-posta" />
+            <TableColumn fx:id="colPhone" prefWidth="120.0" text="Telefon" />
+        </columns>
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+        </columnResizePolicy>
+    </TableView>
+
+    <HBox alignment="CENTER_RIGHT" spacing="15.0">
+        <Button mnemonicParsing="false" onAction="#handleDelete" style="-fx-background-color: #ffcdd2; -fx-text-fill: #c62828;" text="Seçili Kullanıcıyı Sil" />
+        <Button mnemonicParsing="false" onAction="#handleEdit" text="Düzenle" />
+        <Button defaultButton="true" mnemonicParsing="false" onAction="#handleAdd" style="-fx-background-color: #2196F3; -fx-text-fill: white;" text="+ Yeni Kullanıcı Ekle" />
+    </HBox>
+</VBox>
