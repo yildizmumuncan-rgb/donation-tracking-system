@@ -1,0 +1,183 @@
+[
+  {
+    "userName": "Ahmet Yılmaz",
+    "userPhone": "05321000001",
+    "userEmail": "ahmet.yilmaz@ornek.com",
+    "institutionName": "Kızılay",
+    "amount": 500.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-10-05"
+  },
+  {
+    "userName": "Ayşe Demir",
+    "userPhone": "05321000002",
+    "userEmail": "ayse.demir@ornek.com",
+    "institutionName": "LÖSEV",
+    "amount": 250.0,
+    "paymentMethod": "Havale",
+    "date": "2025-10-12"
+  },
+  {
+    "userName": "Mehmet Kaya",
+    "userPhone": "05321000003",
+    "userEmail": "mehmet.kaya@ornek.com",
+    "institutionName": "TEMA Vakfı",
+    "amount": 100.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-10-25"
+  },
+  {
+    "userName": "Fatma Çelik",
+    "userPhone": "05321000004",
+    "userEmail": "fatma.celik@ornek.com",
+    "institutionName": "Mehmetçik Vakfı",
+    "amount": 1000.0,
+    "paymentMethod": "EFT",
+    "date": "2025-11-02"
+  },
+  {
+    "userName": "Mustafa Şahin",
+    "userPhone": "05321000005",
+    "userEmail": "mustafa.sahin@ornek.com",
+    "institutionName": "Kızılay",
+    "amount": 300.0,
+    "paymentMethod": "Banka Kartı",
+    "date": "2025-11-05"
+  },
+  {
+    "userName": "Zeynep Yıldız",
+    "userPhone": "05321000006",
+    "userEmail": "zeynep.yildiz@ornek.com",
+    "institutionName": "TEGV",
+    "amount": 150.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-11-10"
+  },
+  {
+    "userName": "Ali Öztürk",
+    "userPhone": "05321000007",
+    "userEmail": "ali.ozturk@ornek.com",
+    "institutionName": "LÖSEV",
+    "amount": 500.0,
+    "paymentMethod": "Havale",
+    "date": "2025-11-15"
+  },
+  {
+    "userName": "Elif Aydın",
+    "userPhone": "05321000008",
+    "userEmail": "elif.aydin@ornek.com",
+    "institutionName": "Yeşilay",
+    "amount": 200.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-11-20"
+  },
+  {
+    "userName": "Hüseyin Özdemir",
+    "userPhone": "05321000009",
+    "userEmail": "huseyin.ozdemir@ornek.com",
+    "institutionName": "AKUT",
+    "amount": 400.0,
+    "paymentMethod": "EFT",
+    "date": "2025-12-01"
+  },
+  {
+    "userName": "Hatice Arslan",
+    "userPhone": "05321000010",
+    "userEmail": "hatice.arslan@ornek.com",
+    "institutionName": "Kızılay",
+    "amount": 150.0,
+    "paymentMethod": "Banka Kartı",
+    "date": "2025-12-03"
+  },
+  {
+    "userName": "İbrahim Doğan",
+    "userPhone": "05321000011",
+    "userEmail": "ibrahim.dogan@ornek.com",
+    "institutionName": "Darüşşafaka",
+    "amount": 2000.0,
+    "paymentMethod": "Havale",
+    "date": "2025-12-05"
+  },
+  {
+    "userName": "Emine Kılıç",
+    "userPhone": "05321000012",
+    "userEmail": "emine.kilic@ornek.com",
+    "institutionName": "ÇYDD",
+    "amount": 350.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-12-08"
+  },
+  {
+    "userName": "Murat Aslan",
+    "userPhone": "05321000013",
+    "userEmail": "murat.aslan@ornek.com",
+    "institutionName": "HAYTAP",
+    "amount": 100.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-12-10"
+  },
+  {
+    "userName": "Merve Çetin",
+    "userPhone": "05321000014",
+    "userEmail": "merve.cetin@ornek.com",
+    "institutionName": "LÖSEV",
+    "amount": 1500.0,
+    "paymentMethod": "EFT",
+    "date": "2025-12-12"
+  },
+  {
+    "userName": "Burak Kara",
+    "userPhone": "05321000015",
+    "userEmail": "burak.kara@ornek.com",
+    "institutionName": "Mehmetçik Vakfı",
+    "amount": 750.0,
+    "paymentMethod": "Havale",
+    "date": "2025-12-15"
+  },
+  {
+    "userName": "Esra Koç",
+    "userPhone": "05321000016",
+    "userEmail": "esra.koc@ornek.com",
+    "institutionName": "Türk Eğitim Vakfı (TEV)",
+    "amount": 1200.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-12-18"
+  },
+  {
+    "userName": "Ömer Kurt",
+    "userPhone": "05321000017",
+    "userEmail": "omer.kurt@ornek.com",
+    "institutionName": "AFAD",
+    "amount": 600.0,
+    "paymentMethod": "Banka Kartı",
+    "date": "2025-12-20"
+  },
+  {
+    "userName": "Selin Özkan",
+    "userPhone": "05321000018",
+    "userEmail": "selin.ozkan@ornek.com",
+    "institutionName": "Kızılay",
+    "amount": 250.0,
+    "paymentMethod": "Kredi Kartı",
+    "date": "2025-12-22"
+  },
+  {
+    "userName": "Yusuf Şimşek",
+    "userPhone": "05321000019",
+    "userEmail": "yusuf.simsek@ornek.com",
+    "institutionName": "LÖSEV",
+    "amount": 300.0,
+    "paymentMethod": "Havale",
+    "date": "2025-12-25"
+  },
+  {
+    "userName": "Gamze Polat",
+    "userPhone": "05321000020",
+    "userEmail": "gamze.polat@ornek.com",
+    "institutionName": "TEMA Vakfı",
+    "amount": 50.0,
+    "paymentMethod": "SMS",
+    "date": "2025-12-28"
+  }
+
+]

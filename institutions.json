@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Kızılay",
+    "description": "Afet bölgelerine acil yardım, kan bağışı organizasyonu ve sosyal hizmet desteği sağlar."
+  },
+  {
+    "name": "LÖSEV",
+    "description": "Lösemili ve kanser hastası çocukların sağlık ve eğitim ihtiyaçlarını karşılar, ailelerine destek olur."
+  },
+  {
+    "name": "Mehmetçik Vakfı",
+    "description": "Vatan savunmasında şehit ve gazi olanların ailelerine maddi ve manevi destek sağlar."
+  },
+  {
+    "name": "TEMA Vakfı",
+    "description": "Erozyonla mücadele, ağaçlandırma ve doğal varlıkların korunması için çalışmalar yürütür."
+  },
+  {
+    "name": "TEGV",
+    "description": "İlköğretim çağındaki çocuklara okul dışı eğitim desteği vererek gelişimlerine katkı sağlar."
+  },
+  {
+    "name": "Yeşilay",
+    "description": "Alkol, tütün, madde ve teknoloji bağımlılığı ile mücadele eder, sağlıklı yaşamı teşvik eder."
+  },
+  {
+    "name": "AKUT",
+    "description": "Doğal afetlerde ve kazalarda gönüllü arama kurtarma operasyonları yürütür."
+  },
+  {
+    "name": "Darüşşafaka",
+    "description": "Annesi veya babası hayatta olmayan, maddi durumu yetersiz çocuklara tam burslu eğitim sağlar."
+  },
+  {
+    "name": "ÇYDD",
+    "description": "Çağdaş yaşamın ve eğitimin gelişmesi için burslar verir, kız çocuklarının okutulmasına öncülük eder."
+  },
+  {
+    "name": "HAYTAP",
+    "description": "Sahipsiz hayvanların korunması, haklarının savunulması ve yaşam şartlarının iyileştirilmesi için çalışır."
+  },
+  {
+    "name": "Türk Eğitim Vakfı (TEV)",
+    "description": "Başarılı ve maddi desteğe ihtiyacı olan öğrencilere burs vererek eğitimde fırsat eşitliği yaratır."
+  },
+  {
+    "name": "AFAD",
+    "description": "Afet ve acil durumlarda risk azaltma, hazırlık ve müdahale süreçlerini koordine eder."
+  }
+]
